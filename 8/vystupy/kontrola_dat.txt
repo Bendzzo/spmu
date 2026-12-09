@@ -1,0 +1,20 @@
+Rozmery matice: (500, 4097)
+Dátový typ: float64
+Neplatné hodnoty (NaN/Inf): 0
+Vzorkovacia frekvencia: 173.61 Hz
+Trvanie záznamu: 23.599 s (4097 vzoriek)
+Poradie skupín: Z, O, N, F, S (záchvatová skupina S na konci)
+
+Skupina | Počet | Riadky | Min | Max | Medián rozpätia (max-min)
+Z | 100 | 0-99 | -288 | 294 | 307.5  (zdraví, otvorené oči)
+O | 100 | 100-199 | -424 | 360 | 412.0  (zdraví, zatvorené oči)
+N | 100 | 200-299 | -412 | 623 | 365.5  (mimo záchvatu, opačná hemisféra)
+F | 100 | 300-399 | -1147 | 2047 | 370.0  (mimo záchvatu, epileptogénna oblasť)
+S | 100 | 400-499 | -1885 | 2047 | 1729.0  (počas epileptického záchvatu)
+
+Ukážkové merania v grafe (Súbor | Min | Max | Std):
+Z001.txt | -190 | 185 | 42.59
+O001.txt | -164 | 225 | 50.53
+N001.TXT | -226 | 132 | 49.33
+F001.txt | -64 | 123 | 28.63
+S001.txt | -1765 | 1027 | 478.48

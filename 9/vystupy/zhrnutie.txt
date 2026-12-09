@@ -1,0 +1,6 @@
+Vstupný archív: D:\Škola\SPMU\Cvicenia\8\vystupy\eeg_merania.npz
+Pôvodná matica signálov: (500, 4097)
+FFT matica (amplitúdové spektrum, jednostranné): (500, 2049)
+Frekvenčný rozsah: 0.00 Hz až 86.78 Hz
+FFT + PCA (n_components=0.95): tvar (500, 73), vysvetlená variancia 95.04 %
+FFT + Centroid Projection (n_clusters=10): tvar (500, 10), inercia 327803.49
